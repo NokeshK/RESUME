@@ -1,0 +1,91 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 5997 >>
+stream
+BT /F2 19 Tf 0.05 0.08 0.14 rg 1 0 0 1 46 748.0 Tm (NOKESH KOTHAGUNDLA) Tj ET
+BT /F2 11 Tf 0.06 0.38 0.62 rg 1 0 0 1 46 732.0 Tm (Data Scientist  \(Python, Statistical Analysis, Predictive Modeling\)) Tj ET
+BT /F1 9 Tf 0.28 0.33 0.42 rg 1 0 0 1 46 718.0 Tm (Vijayawada, Andhra Pradesh, India  |  kothagundlanokesh@gmail.com  |  github.com/NokeshK) Tj ET
+BT /F1 9 Tf 0.28 0.33 0.42 rg 1 0 0 1 46 706.0 Tm (linkedin.com/in/nokesh-kothagundla-21323932b) Tj ET
+0.06 0.38 0.62 RG 0.8 w 46 696.0 m 566 696.0 l S
+BT /F2 10.5 Tf 0.06 0.38 0.62 rg 1 0 0 1 46 680.0 Tm (PROFESSIONAL SUMMARY) Tj ET
+0.84 0.88 0.93 RG 0.8 w 46 675.0 m 566 675.0 l S
+BT /F1 9.5 Tf 0.15 0.18 0.24 rg 1 0 0 1 46 662.0 Tm (Data Science focused CSE undergraduate \(9.57/10 CGPA\) and Infosys Springboard Machine Learning) Tj ET
+BT /F1 9.5 Tf 0.15 0.18 0.24 rg 1 0 0 1 46 649.5 Tm (Intern experienced in data preprocessing, exploratory data analysis, statistical reasoning,) Tj ET
+BT /F1 9.5 Tf 0.15 0.18 0.24 rg 1 0 0 1 46 637.0 Tm (predictive modeling, and model evaluation.) Tj ET
+BT /F2 10.5 Tf 0.06 0.38 0.62 rg 1 0 0 1 46 618.5 Tm (EDUCATION) Tj ET
+0.84 0.88 0.93 RG 0.8 w 46 613.5 m 566 613.5 l S
+BT /F2 10 Tf 0.09 0.12 0.18 rg 1 0 0 1 46 600.5 Tm (KL University - B.Tech in Computer Science and Engineering) Tj ET
+BT /F2 9.5 Tf 0.06 0.38 0.62 rg 1 0 0 1 415 600.5 Tm (2023 - 2027  |  CGPA: 9.57 / 10) Tj ET
+BT /F1 9.5 Tf 0.09 0.12 0.18 rg 1 0 0 1 46 587.5 Tm (Bhavishya Junior College - Intermediate \(MPC\)) Tj ET
+BT /F1 9.5 Tf 0.25 0.3 0.38 rg 1 0 0 1 428 587.5 Tm (2021 - 2023  |  Percentage: 98%) Tj ET
+BT /F2 10.5 Tf 0.06 0.38 0.62 rg 1 0 0 1 46 571.5 Tm (TECHNICAL SKILLS) Tj ET
+0.84 0.88 0.93 RG 0.8 w 46 566.5 m 566 566.5 l S
+BT /F1 9.2 Tf 0.15 0.18 0.24 rg 1 0 0 1 46 553.5 Tm (Data Science & ML: Python, Pandas, NumPy, Machine Learning, Predictive Modeling, Statistical) Tj ET
+BT /F1 9.2 Tf 0.15 0.18 0.24 rg 1 0 0 1 46 541.5 Tm (Analysis) Tj ET
+BT /F1 9.2 Tf 0.15 0.18 0.24 rg 1 0 0 1 46 529.5 Tm (Analysis & Exploration: Data Cleaning, Exploratory Data Analysis, Data Visualization, Google) Tj ET
+BT /F1 9.2 Tf 0.15 0.18 0.24 rg 1 0 0 1 46 517.5 Tm (Colab) Tj ET
+BT /F1 9.2 Tf 0.15 0.18 0.24 rg 1 0 0 1 46 505.5 Tm (Data & Querying: SQL, MySQL, MongoDB, ETL Fundamentals, Data Processing) Tj ET
+BT /F1 9.2 Tf 0.15 0.18 0.24 rg 1 0 0 1 46 493.5 Tm (AI & Engineering: LLMs, OpenAI APIs, LangGraph, Git, Docker) Tj ET
+BT /F2 10.5 Tf 0.06 0.38 0.62 rg 1 0 0 1 46 475.5 Tm (EXPERIENCE) Tj ET
+0.84 0.88 0.93 RG 0.8 w 46 470.5 m 566 470.5 l S
+BT /F2 10 Tf 0.09 0.12 0.18 rg 1 0 0 1 46 457.5 Tm (Infosys Limited - Machine Learning Intern \(Infosys Springboard Internship 6.0\)) Tj ET
+BT /F2 9 Tf 0.28 0.33 0.42 rg 1 0 0 1 46 444.5 Tm (September 2025 - December 2025) Tj ET
+BT /F1 9.2 Tf 0.15 0.18 0.24 rg 1 0 0 1 52 431.5 Tm (- Worked with Python and Google Colab for structured experimentation and model workflows.) Tj ET
+BT /F1 9.2 Tf 0.15 0.18 0.24 rg 1 0 0 1 52 419.5 Tm (- Performed data cleaning, preprocessing, and exploratory data analysis on project datasets.) Tj ET
+BT /F1 9.2 Tf 0.15 0.18 0.24 rg 1 0 0 1 52 407.5 Tm (- Implemented machine learning models and conducted predictive analytics and model) Tj ET
+BT /F1 9.2 Tf 0.15 0.18 0.24 rg 1 0 0 1 52 395.5 Tm (evaluation.) Tj ET
+BT /F2 10.5 Tf 0.06 0.38 0.62 rg 1 0 0 1 46 377.5 Tm (KEY PROJECTS) Tj ET
+0.84 0.88 0.93 RG 0.8 w 46 372.5 m 566 372.5 l S
+BT /F2 9.8 Tf 0.09 0.12 0.18 rg 1 0 0 1 46 359.5 Tm (Taxi Data Analytics and Prediction Engine  [Python, Pandas, NumPy, SQL, Data Visualization]) Tj ET
+BT /F1 9.1 Tf 0.15 0.18 0.24 rg 1 0 0 1 52 347.0 Tm (- Processed real-world taxi datasets with structured data transformation, cleaning, and) Tj ET
+BT /F1 9.1 Tf 0.15 0.18 0.24 rg 1 0 0 1 52 335.2 Tm (exploratory analysis.) Tj ET
+BT /F1 9.1 Tf 0.15 0.18 0.24 rg 1 0 0 1 52 323.4 Tm (- Developed predictive models and interactive insights for trip patterns and analytics) Tj ET
+BT /F1 9.1 Tf 0.15 0.18 0.24 rg 1 0 0 1 52 311.6 Tm (workflows.) Tj ET
+BT /F2 9.8 Tf 0.09 0.12 0.18 rg 1 0 0 1 46 295.8 Tm (AI Research Agent System  [Python, LangGraph, OpenAI APIs, n8n]) Tj ET
+BT /F1 9.1 Tf 0.15 0.18 0.24 rg 1 0 0 1 52 283.3 Tm (- Built a multi-agent AI research automation workflow orchestrating parallel research tasks) Tj ET
+BT /F1 9.1 Tf 0.15 0.18 0.24 rg 1 0 0 1 52 271.5 Tm (via LangGraph.) Tj ET
+BT /F1 9.1 Tf 0.15 0.18 0.24 rg 1 0 0 1 52 259.7 Tm (- Integrated external APIs and n8n automation to synthesize structured research outputs and) Tj ET
+BT /F1 9.1 Tf 0.15 0.18 0.24 rg 1 0 0 1 52 247.9 Tm (reduce manual lookup.) Tj ET
+BT /F2 9.8 Tf 0.09 0.12 0.18 rg 1 0 0 1 46 232.1 Tm (Healthcare Appointment Management System  [Java, Spring Boot, React.js, MySQL, Docker]) Tj ET
+BT /F1 9.1 Tf 0.15 0.18 0.24 rg 1 0 0 1 52 219.6 Tm (- Engineered a full-stack healthcare appointment platform with REST API architecture and) Tj ET
+BT /F1 9.1 Tf 0.15 0.18 0.24 rg 1 0 0 1 52 207.8 Tm (MySQL persistence.) Tj ET
+BT /F1 9.1 Tf 0.15 0.18 0.24 rg 1 0 0 1 52 196.0 Tm (- Implemented JWT authentication, Spring Security, and role-based access for admin and) Tj ET
+BT /F1 9.1 Tf 0.15 0.18 0.24 rg 1 0 0 1 52 184.2 Tm (patient dashboards.) Tj ET
+BT /F1 9.1 Tf 0.15 0.18 0.24 rg 1 0 0 1 52 172.4 Tm (- Supported appointment booking, rescheduling, cancellation, and containerized deployment) Tj ET
+BT /F1 9.1 Tf 0.15 0.18 0.24 rg 1 0 0 1 52 160.6 Tm (with Docker.) Tj ET
+BT /F2 10.5 Tf 0.06 0.38 0.62 rg 1 0 0 1 46 142.8 Tm (CERTIFICATIONS & PROGRAMS) Tj ET
+0.84 0.88 0.93 RG 0.8 w 46 137.8 m 566 137.8 l S
+BT /F1 9.2 Tf 0.15 0.18 0.24 rg 1 0 0 1 46 124.8 Tm (AWS Certified Cloud Practitioner  |  MongoDB Certified Associate Developer \(License # MDBe52a22p34w\)) Tj ET
+BT /F1 9.2 Tf 0.15 0.18 0.24 rg 1 0 0 1 46 112.3 Tm (Programming in Java \(NPTEL, IIT Kharagpur\)  |  GitHub Foundations  |  PwC Advisory Launchpad) Tj ET
+BT /F1 9.2 Tf 0.15 0.18 0.24 rg 1 0 0 1 46 99.8 Tm (Cambridge English Linguaskill General \(Average Score 143, Speaking 164 / CEFR B2\)) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+6445
+%%EOF
